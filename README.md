@@ -1,5 +1,7 @@
 # SeamPlan
 
+**Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net/seamplan/ · **Video walkthrough:** attached to the [v0.1.0 release](https://github.com/malikwaqas077/seamplan/releases/tag/v0.1.0)
+
 **From an IFC weld schedule and a fit-up picture to a fabrication card a planner can check.**
 
 [![CI](https://github.com/malikwaqas077/seamplan/actions/workflows/ci.yml/badge.svg)](https://github.com/malikwaqas077/seamplan/actions/workflows/ci.yml)
