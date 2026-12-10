@@ -1,0 +1,25 @@
+# Illustrative fit-up windows for the synthetic packages.
+# Not a Power System Services welding procedure, and not EN ISO 5817.
+procedures:
+  - id: WPS-FIL-6
+    weld_type: fillet
+    leg_mm: 6
+    gap_min_mm: 0.0
+    gap_max_mm: 2.0
+    travel_mm_per_min: 220
+    execution_classes: [EXC2, EXC3, EXC4]
+  - id: WPS-BUTT-SQ
+    weld_type: square_butt
+    leg_mm: 0
+    gap_min_mm: 1.0
+    gap_max_mm: 3.0
+    travel_mm_per_min: 160
+    execution_classes: [EXC2, EXC3]
+  - id: WPS-BUTT-V
+    weld_type: single_v
+    leg_mm: 0
+    gap_min_mm: 1.5
+    gap_max_mm: 4.0
+    travel_mm_per_min: 120
+    execution_classes: [EXC2, EXC3, EXC4]
+setup_min: 6

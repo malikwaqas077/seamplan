@@ -1,0 +1,21 @@
+{
+  "n_packages": 24,
+  "n_welds": 119,
+  "reader": "rule",
+  "rule": {
+    "n": 119,
+    "type_accuracy_pct": 100.0,
+    "gap_mae_mm": 0.06,
+    "decision_agreement_pct": 97.5
+  },
+  "model": {
+    "n": 119,
+    "type_accuracy_pct": 100.0,
+    "gap_mae_mm": 0.07,
+    "decision_agreement_pct": 95.8
+  },
+  "n_plan": 66,
+  "n_hold": 53,
+  "showcase_id": "PSS-SYN-001",
+  "note": "Drawn images and an illustrative WPS table. Not shop photographs and not a welding procedure."
+}
